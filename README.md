@@ -73,10 +73,12 @@ The following are shorthand helpers to add readability. Note: only one may be us
 ->daily()
 ->alerts()
 ```
+
 For example:
 ```php
 WeatherMachine::location($lat, $lon)->source('open_weather')->hourly()
 WeatherMachine::location($lat, $lon)->source('open_weather')->alerts()
+```
 
 ### Credits
 
@@ -87,6 +89,7 @@ WeatherMachine::location($lat, $lon)->source('open_weather')->alerts()
 ### License
 
 The MIT License (MIT). Please see [License File](LICENSE.md) for more information.
+
 [link-author]: https://github.com/brookedot
 [link-darksky-author]: https://github.com/holiehandgrenade
 [link-contributors]: ../../contributors
