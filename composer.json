@@ -1,37 +1,45 @@
 {
-    "name": "naughtonium/laravel-dark-sky",
+    "name": "brookedot/laravel-weather-machine",
     "type": "library",
-    "description": "Provides a Wrapper for the DarkSky API",
+    "description": "Provides a Wrapper for the Weather Machine API",
     "keywords": [
-        "naughtonium",
-        "laravel-dark-sky"
+        "weather-machine",
+        "laravel-weather-machine",
+	    "weather"
     ],
-    "homepage": "https://github.com/naughtonium/laravel-dark-sky",
+    "homepage": "https://github.com/BrookeDot/laravel-weather-machine",
     "license": "MIT",
     "authors": [
+        {
+            "name": "Brooke.",
+            "email": "brookedot@pm.me",
+            "homepage": "https://broo.ke",
+            "role": "Developer"
+        },
         {
             "name": "Jack Naughton",
             "email": "jack.naughton18@gmail.com",
             "homepage": "http://naughton.io",
-            "role": "Developer"
+            "role": "Original Developer of Laravel Darksky"
         }
     ],
     "require": {
-        "php": ">=5.4.0",
-        "guzzlehttp/guzzle": "~5.3|~6.0",
-        "illuminate/support": "~5.3"
+        "php": "^8.2",
+        "guzzlehttp/guzzle": "^7.10",
+        "illuminate/support": "^12.0"
     },
     "require-dev": {
-        "phpunit/phpunit" : "4.*"
+        "laravel/pint": "^1.26",
+        "phpunit/phpunit": "^11.0"
     },
     "autoload": {
         "psr-4": {
-            "Naughtonium\\LaravelDarkSky\\": "src"
+            "BrookeDot\\LaravelWeatherMachine\\": "src"
         }
     },
     "autoload-dev": {
         "psr-4": {
-            "Naughtonium\\LaravelDarkSky\\": "tests"
+            "BrookeDot\\LaravelWeatherMachine\\": "tests"
         }
     },
     "scripts": {
@@ -45,10 +53,10 @@
         },
         "laravel": {
             "providers": [
-                "Naughtonium\\LaravelDarkSky\\LaravelDarkSkyServiceProvider"
+                "BrookeDot\\LaravelWeatherMachine\\LaravelWeatherMachineServiceProvider"
             ],
             "aliases": {
-                "DarkSky": "Naughtonium\\LaravelDarkSky\\Facades\\DarkSky"
+                "WeatherMachine": "BrookeDot\\LaravelWeatherMachine\\Facades\\WeatherMachine"
             }
         }
     },
